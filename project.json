@@ -1,0 +1,150 @@
+{
+  "file": "index.html",
+  "title": "名濑 · 潮汐 | NASE — TIDE · 命运扳机 FATE TRIGGER",
+  "type": "web",
+  "preview": "preview.jpg",
+  "description": "浅海里，小鲨鱼追着名濑的指尖游。潮水漫过屏幕，它在深海中露出利齿。\n\n浅海与深海可循环切换或单独显示。播放音乐，光环随低音收放；移动鼠标，海面与人物交错滑动。点击左下角时钟可展开月历。壁纸不含音乐。\n\n✦ 画面：16:9 · 最高 2560 × 1440 / 60 FPS\n✦ 取材：《命运扳机》官方角色设定与插画，非官方同人二创\n✦ 风格：构成主义海报 × 航海图与仪表设计\n✦ 立绘：即梦 Seedream 5.5 生成，后期修整与分层\n✦ 制作：夜寂·入梦｜OpenAI Codex 协助完成画面合成、WebGL 动画与交互\n✦ 官方角色档案：https://mybj.qq.com/act/story/awakeners-detail?slug=nase\n\n感谢「界枢」站长一直以来的支持，让我能用上这些 AI 工具，把想法做成壁纸。",
+  "tags": [
+    "Anime",
+    "Game"
+  ],
+  "general": {
+    "supportsaudioprocessing": true,
+    "properties": {
+      "scene": {
+        "order": 1,
+        "text": "潮汐形态",
+        "type": "combo",
+        "value": 0,
+        "options": [
+          {
+            "label": "双形态循环",
+            "value": 0
+          },
+          {
+            "label": "只看浅海",
+            "value": 1
+          },
+          {
+            "label": "只看深海",
+            "value": 2
+          }
+        ]
+      },
+      "portrait": {
+        "order": 2,
+        "text": "深海面部幻影 · 强度",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 160
+      },
+      "particles": {
+        "order": 3,
+        "text": "水中微粒 · 亮度",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 140
+      },
+      "titles": {
+        "order": 4,
+        "text": "角色名与标题",
+        "type": "bool",
+        "value": true
+      },
+      "parallax": {
+        "order": 5,
+        "text": "鼠标视差",
+        "type": "bool",
+        "value": true
+      },
+      "speed": {
+        "order": 6,
+        "text": "播放速度 %",
+        "type": "slider",
+        "value": 100,
+        "min": 25,
+        "max": 150
+      },
+      "quality": {
+        "order": 7,
+        "text": "渲染分辨率 %",
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 100
+      },
+      "hud": {
+        "order": 8,
+        "text": "航海仪表 HUD · 模拟读数",
+        "type": "bool",
+        "value": true
+      },
+      "clock": {
+        "order": 9,
+        "text": "实时时钟与日期",
+        "type": "bool",
+        "value": true
+      },
+      "month": {
+        "order": 10,
+        "text": "展开月历",
+        "type": "bool",
+        "value": false
+      },
+      "react": {
+        "order": 11,
+        "text": "音频响应",
+        "type": "bool",
+        "value": true
+      },
+      "sensitivity": {
+        "order": 12,
+        "text": "音乐灵敏度 %",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 200
+      },
+      "depth": {
+        "order": 13,
+        "text": "视差幅度 %",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 160
+      },
+      "ringbars": {
+        "order": 14,
+        "text": "环形频谱 · 高度 %",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 150
+      },
+      "ringmotion": {
+        "order": 15,
+        "text": "低音收放 · 幅度 %",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 150
+      },
+      "disclight": {
+        "order": 16,
+        "text": "日轮与深海 · 明暗 %",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 150
+      },
+      "diagnostics": {
+        "order": 17,
+        "text": "启动诊断 · 显示 10 秒",
+        "type": "bool",
+        "value": false
+      }
+    }
+  }
+}

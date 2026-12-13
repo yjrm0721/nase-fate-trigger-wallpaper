@@ -2,6 +2,8 @@
 
 《命运扳机》非官方同人动态壁纸 · Wallpaper Engine · V5.2.2
 
+[Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3855639019) · [在线预览](https://yjrm0721.github.io/nase-fate-trigger-wallpaper/)
+
 浅海里，小鲨鱼追着名濑的指尖游。潮水漫过屏幕，它在深海中露出利齿。
 
 ![浅海 · 名濑与小鲨鱼](tide521/start011.jpg)
